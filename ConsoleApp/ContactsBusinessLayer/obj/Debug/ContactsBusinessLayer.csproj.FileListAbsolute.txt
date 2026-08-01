@@ -1,0 +1,9 @@
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\bin\Debug\ContactsBusinessLayer.dll
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\bin\Debug\ContactsBusinessLayer.pdb
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.csproj.AssemblyReference.cache
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\obj\Debug\Contacts.DFB66D76.Up2Date
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.dll
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsBusinessLayer\obj\Debug\ContactsBusinessLayer.pdb

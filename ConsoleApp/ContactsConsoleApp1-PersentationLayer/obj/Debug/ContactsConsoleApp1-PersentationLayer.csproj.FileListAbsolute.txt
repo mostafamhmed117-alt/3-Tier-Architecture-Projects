@@ -1,0 +1,13 @@
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsConsoleApp1-PersentationLayer.exe.config
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsConsoleApp1-PersentationLayer.exe
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsConsoleApp1-PersentationLayer.pdb
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsBusinessLayer.dll
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsBusinessLayer.pdb
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\ContactsConsoleApp1-PersentationLayer.csproj.AssemblyReference.cache
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\ContactsConsoleApp1-PersentationLayer.csproj.CoreCompileInputs.cache
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\Contacts.6C3C9060.Up2Date
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\ContactsConsoleApp1-PersentationLayer.exe
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\ContactsConsoleApp1-PersentationLayer.pdb
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\obj\Debug\ContactsConsoleApp1-PersentationLayer.exe.config
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\Hossam\source\repos\ContactsBusinessLayer\ContactsConsoleApp1-PersentationLayer\bin\Debug\ContactsDataAccessLayer.pdb

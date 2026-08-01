@@ -1,0 +1,17 @@
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ContactsBusinessLayer.dll
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ContactsBusinessLayer.pdb
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Presentation Layer.csproj.AssemblyReference.cache
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmListContacts.resources
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmAddEditContacts.resources
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Presentation Layer.csproj.GenerateResource.cache
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Presentation Layer.csproj.CoreCompileInputs.cache
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Presenta.B0A29D85.Up2Date
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Hossam\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config

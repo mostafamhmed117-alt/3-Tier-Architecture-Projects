@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2257A40B-584E-4DC5-9D6E-B6E656B59F2D}|ContactsConsoleApp1-PersentationLayer\\ContactsConsoleApp1-PersentationLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsconsoleapp1-persentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2257A40B-584E-4DC5-9D6E-B6E656B59F2D}|ContactsConsoleApp1-PersentationLayer\\ContactsConsoleApp1-PersentationLayer.csproj|solutionrelative:contactsconsoleapp1-persentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5927432D-C753-4575-A3F4-367091AE8F55}|ContactsBusinessLayer\\ContactsBusinessLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsbusinesslayer\\clscountriesbusinesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5927432D-C753-4575-A3F4-367091AE8F55}|ContactsBusinessLayer\\ContactsBusinessLayer.csproj|solutionrelative:contactsbusinesslayer\\clscountriesbusinesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsdataaccesslayer\\clscountriesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\clscountriesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsdataaccesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsdataaccesslayer\\clsdataaccesssetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182C83C0-F42A-4246-8787-8301DEDA2EE1}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\clsdataaccesssetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5927432D-C753-4575-A3F4-367091AE8F55}|ContactsBusinessLayer\\ContactsBusinessLayer.csproj|c:\\users\\hossam\\source\\repos\\contactsbusinesslayer\\contactsbusinesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5927432D-C753-4575-A3F4-367091AE8F55}|ContactsBusinessLayer\\ContactsBusinessLayer.csproj|solutionrelative:contactsbusinesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsCountriesBusinessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsBusinessLayer\\clsCountriesBusinessLayer.cs",
+              "RelativeDocumentMoniker": "ContactsBusinessLayer\\clsCountriesBusinessLayer.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsBusinessLayer\\clsCountriesBusinessLayer.cs",
+              "RelativeToolTip": "ContactsBusinessLayer\\clsCountriesBusinessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T11:52:17.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsCountriesDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\clsCountriesDataAccess.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\clsCountriesDataAccess.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\clsCountriesDataAccess.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\clsCountriesDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T11:28:40.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsDataAccessSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\clsDataAccessSetting.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\clsDataAccessSetting.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\clsDataAccessSetting.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\clsDataAccessSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:14:15.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsDataAccessLayer\\Class1.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\Class1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwJQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:04:21.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsConsoleApp1-PersentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "ContactsConsoleApp1-PersentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsConsoleApp1-PersentationLayer\\Program.cs",
+              "RelativeToolTip": "ContactsConsoleApp1-PersentationLayer\\Program.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAmwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T16:25:24.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsBusinessLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "ContactsBusinessLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Hossam\\source\\repos\\ContactsBusinessLayer\\ContactsBusinessLayer\\Class1.cs",
+              "RelativeToolTip": "ContactsBusinessLayer\\Class1.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwG8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T16:09:01.382Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
