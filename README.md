@@ -88,28 +88,6 @@ A desktop application built with Windows Forms using the same database and busin
 
 ---
 
-## 📸 Screenshots
-
-### Console Application
-
-> Add a screenshot here.
-
-```
-images/console-app.png
-```
-
----
-
-### Windows Forms Application
-
-> Add a screenshot here.
-
-```
-images/windows-forms.png
-```
-
----
-
 ## ⚙️ Getting Started
 
 1. Clone the repository.
